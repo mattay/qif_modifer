@@ -9,7 +9,8 @@ DEV_MODE=false
 # Check if transactions_withMemos.qif exists
 if [ -f "$transactions_withMemos_qif" ]; then
     # Transformation has already been done.
-    rm "$transactions_withMemos_qif" "$transactions_qif"
+    echo "Removed files:"
+    rm -v "$transactions_withMemos_qif" "$transactions_qif"
 elif [ -f "$transactions_qif" ]; then
     # Run cargo if transactions.qif exists
     if test "$DEV_MODE" = true; then
