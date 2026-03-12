@@ -25,6 +25,7 @@ fn clean_up_payer(raw_name: &str) -> &str {
         "Payment To",
         "To",
         "From",
+        "Recurring Payment To"
     ];
 
     let mut cleaned_name = raw_name;
